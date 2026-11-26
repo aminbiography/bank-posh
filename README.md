@@ -1,13 +1,5 @@
-Live URL:
-
-https://aminbiography.github.io/bank-posh/
-
-Login Email: cash@deposit.com
-
-Password: secret
-
-
-# Bank Posh – Online Banking Deposit & Withdrawal Simulator
+# Bank Posh 
+## Online Banking Deposit & Withdrawal Simulator
 
 A browser-based **Banking Balance Management Application** developed using HTML5, CSS3, and vanilla JavaScript. The project provides a simple banking interface with login functionality, deposit operations, withdrawal operations, and real-time balance calculations.
 
@@ -19,12 +11,19 @@ The application demonstrates how JavaScript can manage financial values, process
 
 ## Demo Login Credentials
 
-Use the following credentials to access the balance management interface:
+Use the following demonstration credentials to access the balance management interface.
 
-| Field | Demo Credentials |
-|---|---|
-| Email | `cash@deposit.com` |
-| Password | `secret` |
+**Email**
+
+```text
+cash@deposit.com
+```
+
+**Password**
+
+```text
+secret
+```
 
 **Note:** These are hardcoded demonstration credentials, not secure authentication credentials.
 
@@ -119,6 +118,7 @@ The JavaScript implementation uses logical operations, conditional statements, e
 **Purpose:** Verifies the demonstration login credentials and controls access to the balance form.
 
 **Logical process:**
+
 - Registers a click event listener on the Login button.
 - Retrieves the email input value.
 - Retrieves the password input value.
@@ -147,6 +147,7 @@ document.getElementById('btn-submit').addEventListener('click', function () {
 **Purpose:** Processes a deposit and updates the deposit summary and available balance.
 
 **Logical process:**
+
 - Registers a click event listener on the Deposit button.
 - Retrieves the entered deposit amount.
 - Converts the input string into a numerical value using `parseFloat()`.
@@ -189,6 +190,7 @@ document.getElementById('btn-deposit').addEventListener('click', function () {
 **Purpose:** Processes a withdrawal and updates the withdrawal summary and available balance.
 
 **Logical process:**
+
 - Registers a click event listener on the Withdraw button.
 - Retrieves the entered withdrawal amount.
 - Converts the input string into a numerical value using `parseFloat()`.
@@ -313,12 +315,7 @@ You can also use a local development server to run the application.
 
 ### 4. Access the Banking Interface
 
-Use the demonstration login credentials:
-
-```text
-Email: cash@deposit.com
-Password: secret
-```
+Use the demonstration login credentials provided in the Demo Login Credentials section.
 
 After successful login, the application redirects to the balance form.
 
@@ -392,5 +389,3 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 #BankPosh #BankingApplication #BankingSimulator #OnlineBanking #BalanceManagement #CashDeposit #CashWithdrawal #DepositFunction #WithdrawalFunction #BankBalance #FinancialApplication #JavaScriptLogic #JavaScriptFunctions #LogicalFunctions #ConditionalStatements #DOMManipulation #EventHandling #HTML5 #CSS3 #JavaScript #FrontendDevelopment #WebDevelopment #CodingExploration #ResearchProject #MohammadAminulIslam
 
 ---
-
-  
