@@ -373,6 +373,8 @@ Bank Posh is a front-end banking simulation intended for coding exploration, res
 
 **Do not use real banking credentials, personal financial information, or actual money with this application.**
 
+---
+
 ## Author
 
 **Mohammad Aminul Islam**
